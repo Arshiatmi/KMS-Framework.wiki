@@ -1,4 +1,4 @@
 # Welcome to the KMS-Framework wiki!
-Apologize Me. This Framework Still Creating And It Will Be Completed Really Soon.
+A Well Framework That Helps You To Hack!
 
-Thanks For You Watching...
+Thanks, Ar$h1a
